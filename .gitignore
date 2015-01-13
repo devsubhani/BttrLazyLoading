@@ -7,3 +7,4 @@
 /demo/js/analytics.js
 *.log
 /.idea
+config.bat
